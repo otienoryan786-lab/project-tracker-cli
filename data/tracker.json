@@ -15,8 +15,8 @@
     {
       "id": 1,
       "title": "CLI Tool",
-      "description": "Command-line project tracker",
-      "due_date": "2026-12-31",
+      "description": "",
+      "due_date": "2027-01-31",
       "owner_id": 1,
       "contributors": [
         "Alex",
@@ -36,25 +36,6 @@
           "status": "pending",
           "assigned_to": "Wanjiru",
           "project_id": 1
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "title": "Portfolio Website",
-      "description": "Personal portfolio site",
-      "due_date": "2027-01-15",
-      "owner_id": 2,
-      "contributors": [
-        "Wanjiru"
-      ],
-      "tasks": [
-        {
-          "id": 3,
-          "title": "Design landing page",
-          "status": "pending",
-          "assigned_to": null,
-          "project_id": 2
         }
       ]
     }
