@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "email": "alex@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Wanjiru",
+      "email": "wanjiru@example.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "CLI Tool",
+      "description": "Command-line project tracker",
+      "due_date": "2026-12-31",
+      "owner_id": 1,
+      "contributors": [
+        "Alex",
+        "Wanjiru"
+      ],
+      "tasks": [
+        {
+          "id": 1,
+          "title": "Implement add-task",
+          "status": "complete",
+          "assigned_to": "Alex",
+          "project_id": 1
+        },
+        {
+          "id": 2,
+          "title": "Write README",
+          "status": "pending",
+          "assigned_to": "Wanjiru",
+          "project_id": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Portfolio Website",
+      "description": "Personal portfolio site",
+      "due_date": "2027-01-15",
+      "owner_id": 2,
+      "contributors": [
+        "Wanjiru"
+      ],
+      "tasks": [
+        {
+          "id": 3,
+          "title": "Design landing page",
+          "status": "pending",
+          "assigned_to": null,
+          "project_id": 2
+        }
+      ]
+    }
+  ]
+}
