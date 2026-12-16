@@ -106,4 +106,3 @@ Delete commands, due-date reminders, CSV export, task priorities.
 ## Author
 
 Ryan Otieno, Moringa School
-# project-tracker-cli
